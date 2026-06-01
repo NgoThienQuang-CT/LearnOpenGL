@@ -1,0 +1,17 @@
+# Generated from CLion C/C++ Code Style settings
+---
+Language: Cpp
+BasedOnStyle: Google
+AccessModifierOffset: -4
+AlignArrayOfStructures: Left
+AlignConsecutiveAssignments: true
+AlignConsecutiveMacros: true
+AllowShortFunctionsOnASingleLine: Empty
+BreakAfterAttributes: Always
+BreakBeforeBraces: Linux
+ColumnLimit: 120
+Cpp11BracedListStyle: Block
+IndentWidth: 4
+MaxEmptyLinesToKeep: 1
+PointerAlignment: Left
+...
